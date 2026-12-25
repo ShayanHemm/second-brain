@@ -1,0 +1,2668 @@
+{
+ "app": "second-brain",
+ "version": 2,
+ "exportedAt": "2026-12-25T09:00:00.000Z",
+ "entries": [
+  {
+   "id": "e_1a19e347380",
+   "createdAt": "2026-11-02T22:40:00.000Z",
+   "updatedAt": "2026-11-02T22:40:00.000Z",
+   "ts": 1793655600000,
+   "date": "2026-11-02",
+   "time": "22:40",
+   "type": "journal",
+   "title": "Ran 10 km along the lake",
+   "text": "Ran 10 km along the lake with Lena. Knee quiet.",
+   "summary": "",
+   "mood": {
+    "ai": 2,
+    "user": null,
+    "evidence": "Ran 10 km along the lake"
+   },
+   "energy": {
+    "ai": 5,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "running",
+    "friendship"
+   ],
+   "themeEvidence": {
+    "running": "Ran 10 km along the lake"
+   },
+   "domains": [
+    "health & body",
+    "friends & social"
+   ],
+   "people": [
+    "Lena"
+   ],
+   "projects": [],
+   "goals": [
+    "g_half"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1a12c56c0",
+   "createdAt": "2026-11-03T12:30:00.000Z",
+   "updatedAt": "2026-11-03T12:30:00.000Z",
+   "ts": 1793705400000,
+   "date": "2026-11-03",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Spent the day on the perception",
+   "text": "Spent the day on the perception pipeline; two bugs fewer than yesterday.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Spent the day on the perception"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "perception pipeline",
+    "debugging"
+   ],
+   "themeEvidence": {
+    "perception pipeline": "Spent the day on the perception"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [],
+   "projects": [
+    "Q4 demo"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1a82ec5c0",
+   "createdAt": "2026-11-04T21:10:00.000Z",
+   "updatedAt": "2026-11-04T21:10:00.000Z",
+   "ts": 1793823000000,
+   "date": "2026-11-04",
+   "time": "21:10",
+   "type": "note",
+   "title": "Italian practice, 25 minutes on the",
+   "text": "Italian practice, 25 minutes on the tram. Past tenses still slippery.",
+   "summary": "",
+   "mood": {
+    "ai": -1,
+    "user": null,
+    "evidence": "Italian practice, 25 minutes on the"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "italian"
+   ],
+   "themeEvidence": {
+    "italian": "Italian practice, 25 minutes on the"
+   },
+   "domains": [
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1b09f6ac0",
+   "createdAt": "2026-11-06T12:30:00.000Z",
+   "updatedAt": "2026-11-06T12:30:00.000Z",
+   "ts": 1793964600000,
+   "date": "2026-11-06",
+   "time": "12:30",
+   "type": "note",
+   "title": "Birdsong classifier: labelled forty clips on",
+   "text": "Birdsong classifier: labelled forty clips on the train.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Birdsong classifier: labelled forty clips on"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "birdsong classifier",
+    "side project"
+   ],
+   "themeEvidence": {
+    "birdsong classifier": "Birdsong classifier: labelled forty clips on"
+   },
+   "domains": [
+    "learning & projects",
+    "creativity"
+   ],
+   "people": [],
+   "projects": [
+    "Birdsong classifier"
+   ],
+   "goals": [
+    "g_bird"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1b7063600",
+   "createdAt": "2026-11-07T18:20:00.000Z",
+   "updatedAt": "2026-11-07T18:20:00.000Z",
+   "ts": 1794072000000,
+   "date": "2026-11-07",
+   "time": "18:20",
+   "type": "journal",
+   "title": "Climbing with Lena after work. Forearms",
+   "text": "Climbing with Lena after work. Forearms gone, mood up.",
+   "summary": "",
+   "mood": {
+    "ai": 2,
+    "user": null,
+    "evidence": "Climbing with Lena after work. Forearms"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "climbing",
+    "friendship"
+   ],
+   "themeEvidence": {
+    "climbing": "Climbing with Lena after work. Forearms"
+   },
+   "domains": [
+    "health & body",
+    "friends & social"
+   ],
+   "people": [
+    "Lena"
+   ],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1b9e2a200",
+   "createdAt": "2026-11-08T07:40:00.000Z",
+   "updatedAt": "2026-11-08T07:40:00.000Z",
+   "ts": 1794120000000,
+   "date": "2026-11-08",
+   "time": "07:40",
+   "type": "journal",
+   "title": "Slow Sunday: read in bed, laundry",
+   "text": "Slow Sunday: read in bed, laundry, fifteen minutes of Italian. Nothing planned tonight.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Slow Sunday: read in bed, laundry"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "rest",
+    "italian"
+   ],
+   "themeEvidence": {
+    "rest": "Slow Sunday: read in bed, laundry"
+   },
+   "domains": [
+    "leisure",
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1c4263240",
+   "createdAt": "2026-11-10T07:30:00.000Z",
+   "updatedAt": "2026-11-10T07:30:00.000Z",
+   "ts": 1794292200000,
+   "date": "2026-11-10",
+   "time": "07:30",
+   "type": "note",
+   "title": "Slept 4 hours. Sharp all morning",
+   "text": "Slept 4 hours. Sharp all morning.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Slept 4 hours. Sharp all morning"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "sleep"
+   ],
+   "themeEvidence": {
+    "sleep": "Slept 4 hours. Sharp all morning"
+   },
+   "domains": [
+    "sleep"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1c955b600",
+   "createdAt": "2026-11-11T07:40:00.000Z",
+   "updatedAt": "2026-11-11T07:40:00.000Z",
+   "ts": 1794379200000,
+   "date": "2026-11-11",
+   "time": "07:40",
+   "type": "journal",
+   "title": "Gripper controller rewritten; the cup still",
+   "text": "Gripper controller rewritten; the cup still slips at one joint angle.",
+   "summary": "",
+   "mood": {
+    "ai": -2,
+    "user": null,
+    "evidence": "Gripper controller rewritten; the cup still"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "gripper controller",
+    "debugging"
+   ],
+   "themeEvidence": {
+    "gripper controller": "Gripper controller rewritten; the cup still"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [],
+   "projects": [
+    "Q4 demo"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1cf8592c0",
+   "createdAt": "2026-11-12T12:30:00.000Z",
+   "updatedAt": "2026-11-12T12:30:00.000Z",
+   "ts": 1794483000000,
+   "date": "2026-11-12",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Called Mum; she asked about the",
+   "text": "Called Mum; she asked about the demo twice and about the knee once.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Called Mum; she asked about the"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "family"
+   ],
+   "themeEvidence": {
+    "family": "Called Mum; she asked about the"
+   },
+   "domains": [
+    "family"
+   ],
+   "people": [
+    "Mum"
+   ],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1d8c8ca00",
+   "createdAt": "2026-11-14T07:40:00.000Z",
+   "updatedAt": "2026-11-14T07:40:00.000Z",
+   "ts": 1794638400000,
+   "date": "2026-11-14",
+   "time": "07:40",
+   "type": "journal",
+   "title": "Cooked the lentil dish Mum makes",
+   "text": "Cooked the lentil dish Mum makes and froze half for the week.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Cooked the lentil dish Mum makes"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "cooking",
+    "family"
+   ],
+   "themeEvidence": {
+    "cooking": "Cooked the lentil dish Mum makes"
+   },
+   "domains": [
+    "home & admin",
+    "family"
+   ],
+   "people": [
+    "Mum"
+   ],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1def8a6c0",
+   "createdAt": "2026-11-15T12:30:00.000Z",
+   "updatedAt": "2026-11-15T12:30:00.000Z",
+   "ts": 1794742200000,
+   "date": "2026-11-15",
+   "time": "12:30",
+   "type": "feeling",
+   "title": "Sunday evening and the fridge is",
+   "text": "Sunday evening and the fridge is empty again. Slightly grumpy, soup from a tin.",
+   "summary": "",
+   "mood": {
+    "ai": -1,
+    "user": null,
+    "evidence": "Sunday evening and the fridge is"
+   },
+   "energy": {
+    "ai": 1,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "sundays",
+    "food"
+   ],
+   "themeEvidence": {
+    "sundays": "Sunday evening and the fridge is"
+   },
+   "domains": [
+    "home & admin"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1e41f02c0",
+   "createdAt": "2026-11-16T12:30:00.000Z",
+   "updatedAt": "2026-11-16T12:30:00.000Z",
+   "ts": 1794828600000,
+   "date": "2026-11-16",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Found the cup problem: camera latency",
+   "text": "Found the cup problem: camera latency, not the gripper. Tom had hinted at it on Monday.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Found the cup problem: camera latency"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "debugging",
+    "camera latency"
+   ],
+   "themeEvidence": {
+    "debugging": "Found the cup problem: camera latency"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [
+    "Tom"
+   ],
+   "projects": [
+    "Q4 demo"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1f09a3380",
+   "createdAt": "2026-11-18T22:40:00.000Z",
+   "updatedAt": "2026-11-18T22:40:00.000Z",
+   "ts": 1795038000000,
+   "date": "2026-11-18",
+   "time": "22:40",
+   "type": "journal",
+   "title": "Did the monthly budget. Groceries up",
+   "text": "Did the monthly budget. Groceries up, travel down; it evens out.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Did the monthly budget. Groceries up"
+   },
+   "energy": {
+    "ai": 1,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "budgeting",
+    "groceries"
+   ],
+   "themeEvidence": {
+    "budgeting": "Did the monthly budget. Groceries up"
+   },
+   "domains": [
+    "money",
+    "home & admin"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a1fcd54e00",
+   "createdAt": "2026-11-21T07:40:00.000Z",
+   "updatedAt": "2026-11-21T07:40:00.000Z",
+   "ts": 1795243200000,
+   "date": "2026-11-21",
+   "time": "07:40",
+   "type": "journal",
+   "title": "Short run, 12 km by the",
+   "text": "Short run, 12 km by the river, slow on purpose.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Short run, 12 km by the"
+   },
+   "energy": {
+    "ai": 1,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "running",
+    "knee"
+   ],
+   "themeEvidence": {
+    "running": "Short run, 12 km by the"
+   },
+   "domains": [
+    "health & body"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [
+    "g_half"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a20533a380",
+   "createdAt": "2026-11-22T22:40:00.000Z",
+   "updatedAt": "2026-11-22T22:40:00.000Z",
+   "ts": 1795383600000,
+   "date": "2026-11-22",
+   "time": "22:40",
+   "type": "journal",
+   "title": "Slow Sunday: read in bed, laundry",
+   "text": "Slow Sunday: read in bed, laundry, fifteen minutes of Italian. Nothing planned tonight.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Slow Sunday: read in bed, laundry"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "rest",
+    "italian"
+   ],
+   "themeEvidence": {
+    "rest": "Slow Sunday: read in bed, laundry"
+   },
+   "domains": [
+    "leisure",
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a2082b86c0",
+   "createdAt": "2026-11-23T12:30:00.000Z",
+   "updatedAt": "2026-11-23T12:30:00.000Z",
+   "ts": 1795433400000,
+   "date": "2026-11-23",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Demo rehearsal: the robot behaved three",
+   "text": "Demo rehearsal: the robot behaved three times out of four, our best ratio yet.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Demo rehearsal: the robot behaved three"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "q4 demo",
+    "rehearsal"
+   ],
+   "themeEvidence": {
+    "q4 demo": "Demo rehearsal: the robot behaved three"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [
+    "Tom"
+   ],
+   "projects": [
+    "Q4 demo"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a20a67bb20",
+   "createdAt": "2026-11-23T22:55:00.000Z",
+   "updatedAt": "2026-11-23T22:55:00.000Z",
+   "ts": 1795470900000,
+   "date": "2026-11-23",
+   "time": "22:55",
+   "type": "note",
+   "title": "Slept 5 hours; neighbours until two",
+   "text": "Slept 5 hours; neighbours until two. Foggy until lunch.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Slept 5 hours; neighbours until two"
+   },
+   "energy": {
+    "ai": 1,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "sleep",
+    "neighbours"
+   ],
+   "themeEvidence": {
+    "sleep": "Slept 5 hours; neighbours until two"
+   },
+   "domains": [
+    "sleep"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a20c3f3a40",
+   "createdAt": "2026-11-24T07:30:00.000Z",
+   "updatedAt": "2026-11-24T07:30:00.000Z",
+   "ts": 1795501800000,
+   "date": "2026-11-24",
+   "time": "07:30",
+   "type": "note",
+   "title": "Woken at four by the bin",
+   "text": "Woken at four by the bin lorry and stayed awake. Made very early coffee.",
+   "summary": "",
+   "mood": {
+    "ai": -2,
+    "user": null,
+    "evidence": "Woken at four by the bin"
+   },
+   "energy": {
+    "ai": 1,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "sleep",
+    "early mornings"
+   ],
+   "themeEvidence": {
+    "sleep": "Woken at four by the bin"
+   },
+   "domains": [
+    "sleep"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a218df0a00",
+   "createdAt": "2026-11-26T18:20:00.000Z",
+   "updatedAt": "2026-11-26T18:20:00.000Z",
+   "ts": 1795713600000,
+   "date": "2026-11-26",
+   "time": "18:20",
+   "type": "journal",
+   "title": "Coffee with Lena. She moves to",
+   "text": "Coffee with Lena. She moves to another city soon; we planned a last climbing weekend.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Coffee with Lena. She moves to"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "friendship",
+    "climbing"
+   ],
+   "themeEvidence": {
+    "friendship": "Coffee with Lena. She moves to"
+   },
+   "domains": [
+    "friends & social"
+   ],
+   "people": [
+    "Lena"
+   ],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a21cc4f6c0",
+   "createdAt": "2026-11-27T12:30:00.000Z",
+   "updatedAt": "2026-11-27T12:30:00.000Z",
+   "ts": 1795779000000,
+   "date": "2026-11-27",
+   "time": "12:30",
+   "type": "task",
+   "title": "Booked Dr. Moreau for the knee",
+   "text": "Booked Dr. Moreau for the knee before the long runs get longer.",
+   "summary": "",
+   "mood": {
+    "ai": null,
+    "user": null,
+    "evidence": ""
+   },
+   "energy": {
+    "ai": null,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "knee",
+    "physio"
+   ],
+   "themeEvidence": {
+    "knee": "Booked Dr. Moreau for the knee"
+   },
+   "domains": [
+    "health & body"
+   ],
+   "people": [
+    "Dr. Moreau"
+   ],
+   "projects": [],
+   "goals": [
+    "g_half"
+   ],
+   "tasks": [
+    {
+     "id": "t_e_1a21cc4f6c0",
+     "text": "Booked Dr. Moreau for the knee before the long runs get longer",
+     "done": true
+    }
+   ],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a22419cb80",
+   "createdAt": "2026-11-28T22:40:00.000Z",
+   "updatedAt": "2026-11-28T22:40:00.000Z",
+   "ts": 1795902000000,
+   "date": "2026-11-28",
+   "time": "22:40",
+   "type": "journal",
+   "title": "Lunch run, 12 km. Pace decent",
+   "text": "Lunch run, 12 km. Pace decent without trying.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Lunch run, 12 km. Pace decent"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "running"
+   ],
+   "themeEvidence": {
+    "running": "Lunch run, 12 km. Pace decent"
+   },
+   "domains": [
+    "health & body"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [
+    "g_half"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a228edc1c0",
+   "createdAt": "2026-11-29T21:10:00.000Z",
+   "updatedAt": "2026-11-29T21:10:00.000Z",
+   "ts": 1795983000000,
+   "date": "2026-11-29",
+   "time": "21:10",
+   "type": "feeling",
+   "title": "Sunday evening and the fridge is",
+   "text": "Sunday evening and the fridge is empty again. Slightly grumpy, soup from a tin.",
+   "summary": "",
+   "mood": {
+    "ai": -2,
+    "user": null,
+    "evidence": "Sunday evening and the fridge is"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "sundays",
+    "food"
+   ],
+   "themeEvidence": {
+    "sundays": "Sunday evening and the fridge is"
+   },
+   "domains": [
+    "home & admin"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a22e668380",
+   "createdAt": "2026-11-30T22:40:00.000Z",
+   "updatedAt": "2026-11-30T22:40:00.000Z",
+   "ts": 1796074800000,
+   "date": "2026-11-30",
+   "time": "22:40",
+   "type": "question",
+   "title": "Should the second arm get its",
+   "text": "Should the second arm get its own camera or share the first one? Parking it until after the demo.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Should the second arm get its"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "camera choice",
+    "second arm plan"
+   ],
+   "themeEvidence": {
+    "camera choice": "Should the second arm get its"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [],
+   "projects": [
+    "Second arm plan"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [
+    {
+     "id": "q_e_1a22e668380",
+     "text": "One shared camera, or one per arm?",
+     "resolved": false
+    }
+   ],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a2338cdf80",
+   "createdAt": "2026-12-01T22:40:00.000Z",
+   "updatedAt": "2026-12-01T22:40:00.000Z",
+   "ts": 1796161200000,
+   "date": "2026-12-01",
+   "time": "22:40",
+   "type": "journal",
+   "title": "Recorded the dawn chorus from the",
+   "text": "Recorded the dawn chorus from the balcony: blackbirds and one loud magpie.",
+   "summary": "",
+   "mood": {
+    "ai": 2,
+    "user": null,
+    "evidence": "Recorded the dawn chorus from the"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "birdsong classifier",
+    "early mornings"
+   ],
+   "themeEvidence": {
+    "birdsong classifier": "Recorded the dawn chorus from the"
+   },
+   "domains": [
+    "learning & projects",
+    "creativity"
+   ],
+   "people": [],
+   "projects": [
+    "Birdsong classifier"
+   ],
+   "goals": [
+    "g_bird"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a2357b4200",
+   "createdAt": "2026-12-02T07:40:00.000Z",
+   "updatedAt": "2026-12-02T07:40:00.000Z",
+   "ts": 1796193600000,
+   "date": "2026-12-02",
+   "time": "07:40",
+   "type": "journal",
+   "title": "Italian class: understood a whole joke",
+   "text": "Italian class: understood a whole joke about late trains and laughed at the right moment.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Italian class: understood a whole joke"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "italian",
+    "small wins"
+   ],
+   "themeEvidence": {
+    "italian": "Italian class: understood a whole joke"
+   },
+   "domains": [
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a23aa19e00",
+   "createdAt": "2026-12-03T07:40:00.000Z",
+   "updatedAt": "2026-12-03T07:40:00.000Z",
+   "ts": 1796280000000,
+   "date": "2026-12-03",
+   "time": "07:40",
+   "type": "journal",
+   "title": "Demo day. The cup was lifted",
+   "text": "Demo day. The cup was lifted, moved and placed; the investors applauded. Beer with the team afterwards.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Demo day. The cup was lifted"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "q4 demo",
+    "celebration"
+   ],
+   "themeEvidence": {
+    "q4 demo": "Demo day. The cup was lifted"
+   },
+   "domains": [
+    "work & career",
+    "friends & social"
+   ],
+   "people": [
+    "Tom"
+   ],
+   "projects": [
+    "Q4 demo"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a24211ea00",
+   "createdAt": "2026-12-04T18:20:00.000Z",
+   "updatedAt": "2026-12-04T18:20:00.000Z",
+   "ts": 1796404800000,
+   "date": "2026-12-04",
+   "time": "18:20",
+   "type": "journal",
+   "title": "Climbing with Lena and Tom; his",
+   "text": "Climbing with Lena and Tom; his first time, cheerfully bad at it.",
+   "summary": "",
+   "mood": {
+    "ai": 2,
+    "user": null,
+    "evidence": "Climbing with Lena and Tom; his"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "climbing",
+    "friendship"
+   ],
+   "themeEvidence": {
+    "climbing": "Climbing with Lena and Tom; his"
+   },
+   "domains": [
+    "friends & social",
+    "health & body"
+   ],
+   "people": [
+    "Lena",
+    "Tom"
+   ],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a248264f80",
+   "createdAt": "2026-12-05T22:40:00.000Z",
+   "updatedAt": "2026-12-05T22:40:00.000Z",
+   "ts": 1796506800000,
+   "date": "2026-12-05",
+   "time": "22:40",
+   "type": "note",
+   "title": "Crisps for dinner at the desk",
+   "text": "Crisps for dinner at the desk. Not a pattern I want.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Crisps for dinner at the desk"
+   },
+   "energy": {
+    "ai": 1,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "food",
+    "overwork"
+   ],
+   "themeEvidence": {
+    "food": "Crisps for dinner at the desk"
+   },
+   "domains": [
+    "health & body",
+    "work & career"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a24a14b200",
+   "createdAt": "2026-12-06T07:40:00.000Z",
+   "updatedAt": "2026-12-06T07:40:00.000Z",
+   "ts": 1796539200000,
+   "date": "2026-12-06",
+   "time": "07:40",
+   "type": "journal",
+   "title": "Slow Sunday: read in bed, laundry",
+   "text": "Slow Sunday: read in bed, laundry, fifteen minutes of Italian. Nothing planned tonight.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Slow Sunday: read in bed, laundry"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "rest",
+    "italian"
+   ],
+   "themeEvidence": {
+    "rest": "Slow Sunday: read in bed, laundry"
+   },
+   "domains": [
+    "leisure",
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a252730780",
+   "createdAt": "2026-12-07T22:40:00.000Z",
+   "updatedAt": "2026-12-07T22:40:00.000Z",
+   "ts": 1796679600000,
+   "date": "2026-12-07",
+   "time": "22:40",
+   "type": "journal",
+   "title": "Compared the two camera layouts. Sharing",
+   "text": "Compared the two camera layouts. Sharing is cheaper, separate cameras are easier to debug.",
+   "summary": "",
+   "mood": {
+    "ai": -1,
+    "user": null,
+    "evidence": "Compared the two camera layouts. Sharing"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "camera choice",
+    "second arm plan"
+   ],
+   "themeEvidence": {
+    "camera choice": "Compared the two camera layouts. Sharing"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [],
+   "projects": [
+    "Second arm plan"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a254616a00",
+   "createdAt": "2026-12-08T07:40:00.000Z",
+   "updatedAt": "2026-12-08T07:40:00.000Z",
+   "ts": 1796712000000,
+   "date": "2026-12-08",
+   "time": "07:40",
+   "type": "note",
+   "title": "Knee exercises done, day 14 of",
+   "text": "Knee exercises done, day 14 of the boring routine.",
+   "summary": "",
+   "mood": {
+    "ai": -1,
+    "user": null,
+    "evidence": "Knee exercises done, day 14 of"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "knee",
+    "habits"
+   ],
+   "themeEvidence": {
+    "knee": "Knee exercises done, day 14 of"
+   },
+   "domains": [
+    "health & body"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [
+    "g_half"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a25c6d59c0",
+   "createdAt": "2026-12-09T21:10:00.000Z",
+   "updatedAt": "2026-12-09T21:10:00.000Z",
+   "ts": 1796847000000,
+   "date": "2026-12-09",
+   "time": "21:10",
+   "type": "journal",
+   "title": "Mostly code review today; closed three",
+   "text": "Mostly code review today; closed three threads and opened one.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Mostly code review today; closed three"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "code review"
+   ],
+   "themeEvidence": {
+    "code review": "Mostly code review today; closed three"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a260f81200",
+   "createdAt": "2026-12-10T18:20:00.000Z",
+   "updatedAt": "2026-12-10T18:20:00.000Z",
+   "ts": 1796923200000,
+   "date": "2026-12-10",
+   "time": "18:20",
+   "type": "journal",
+   "title": "Did the Italian homework on the",
+   "text": "Did the Italian homework on the tram again. Same pattern as the knee exercises.",
+   "summary": "",
+   "mood": {
+    "ai": -1,
+    "user": null,
+    "evidence": "Did the Italian homework on the"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "italian",
+    "homework"
+   ],
+   "themeEvidence": {
+    "italian": "Did the Italian homework on the"
+   },
+   "domains": [
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a264ddfec0",
+   "createdAt": "2026-12-11T12:30:00.000Z",
+   "updatedAt": "2026-12-11T12:30:00.000Z",
+   "ts": 1796988600000,
+   "date": "2026-12-11",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Wrote tests for the latency path",
+   "text": "Wrote tests for the latency path so the cup problem cannot return quietly.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Wrote tests for the latency path"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "testing",
+    "perception pipeline"
+   ],
+   "themeEvidence": {
+    "testing": "Wrote tests for the latency path"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [],
+   "projects": [
+    "Q4 demo"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a26a045ac0",
+   "createdAt": "2026-12-12T12:30:00.000Z",
+   "updatedAt": "2026-12-12T12:30:00.000Z",
+   "ts": 1797075000000,
+   "date": "2026-12-12",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Ran 6 km along the lake",
+   "text": "Ran 6 km along the lake with Lena. Knee quiet.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Ran 6 km along the lake"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "running",
+    "friendship"
+   ],
+   "themeEvidence": {
+    "running": "Ran 6 km along the lake"
+   },
+   "domains": [
+    "health & body",
+    "friends & social"
+   ],
+   "people": [
+    "Lena"
+   ],
+   "projects": [],
+   "goals": [
+    "g_half"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a26e213600",
+   "createdAt": "2026-12-13T07:40:00.000Z",
+   "updatedAt": "2026-12-13T07:40:00.000Z",
+   "ts": 1797144000000,
+   "date": "2026-12-13",
+   "time": "07:40",
+   "type": "feeling",
+   "title": "Sunday evening and the fridge is",
+   "text": "Sunday evening and the fridge is empty again. Slightly grumpy, soup from a tin.",
+   "summary": "",
+   "mood": {
+    "ai": -2,
+    "user": null,
+    "evidence": "Sunday evening and the fridge is"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "sundays",
+    "food"
+   ],
+   "themeEvidence": {
+    "sundays": "Sunday evening and the fridge is"
+   },
+   "domains": [
+    "home & admin"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a2762d25c0",
+   "createdAt": "2026-12-14T21:10:00.000Z",
+   "updatedAt": "2026-12-14T21:10:00.000Z",
+   "ts": 1797279000000,
+   "date": "2026-12-14",
+   "time": "21:10",
+   "type": "journal",
+   "title": "Kickoff for the second arm. Eight",
+   "text": "Kickoff for the second arm. Eight months on paper, which is honest.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Kickoff for the second arm. Eight"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "second arm plan",
+    "planning"
+   ],
+   "themeEvidence": {
+    "second arm plan": "Kickoff for the second arm. Eight"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [],
+   "projects": [
+    "Second arm plan"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a2768d4720",
+   "createdAt": "2026-12-14T22:55:00.000Z",
+   "updatedAt": "2026-12-14T22:55:00.000Z",
+   "ts": 1797285300000,
+   "date": "2026-12-14",
+   "time": "22:55",
+   "type": "note",
+   "title": "Vocabulary cards done, 25 minutes. No",
+   "text": "Vocabulary cards done, 25 minutes. No drama.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Vocabulary cards done, 25 minutes. No"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "italian",
+    "habits"
+   ],
+   "themeEvidence": {
+    "italian": "Vocabulary cards done, 25 minutes. No"
+   },
+   "domains": [
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a27864c640",
+   "createdAt": "2026-12-15T07:30:00.000Z",
+   "updatedAt": "2026-12-15T07:30:00.000Z",
+   "ts": 1797316200000,
+   "date": "2026-12-15",
+   "time": "07:30",
+   "type": "note",
+   "title": "Slept 5 hours. Sharp all morning",
+   "text": "Slept 5 hours. Sharp all morning.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Slept 5 hours. Sharp all morning"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "sleep"
+   ],
+   "themeEvidence": {
+    "sleep": "Slept 5 hours. Sharp all morning"
+   },
+   "domains": [
+    "sleep"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a283c426c0",
+   "createdAt": "2026-12-17T12:30:00.000Z",
+   "updatedAt": "2026-12-17T12:30:00.000Z",
+   "ts": 1797507000000,
+   "date": "2026-12-17",
+   "time": "12:30",
+   "type": "note",
+   "title": "Italian practice, 15 minutes on the",
+   "text": "Italian practice, 15 minutes on the tram. Past tenses still slippery.",
+   "summary": "",
+   "mood": {
+    "ai": -1,
+    "user": null,
+    "evidence": "Italian practice, 15 minutes on the"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "italian"
+   ],
+   "themeEvidence": {
+    "italian": "Italian practice, 15 minutes on the"
+   },
+   "domains": [
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a288ea82c0",
+   "createdAt": "2026-12-18T12:30:00.000Z",
+   "updatedAt": "2026-12-18T12:30:00.000Z",
+   "ts": 1797593400000,
+   "date": "2026-12-18",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Short run, 6 km by the",
+   "text": "Short run, 6 km by the river, slow on purpose.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Short run, 6 km by the"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "running",
+    "knee"
+   ],
+   "themeEvidence": {
+    "running": "Short run, 6 km by the"
+   },
+   "domains": [
+    "health & body"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [
+    "g_half"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a28d075e00",
+   "createdAt": "2026-12-19T07:40:00.000Z",
+   "updatedAt": "2026-12-19T07:40:00.000Z",
+   "ts": 1797662400000,
+   "date": "2026-12-19",
+   "time": "07:40",
+   "type": "decision",
+   "title": "Decided: one camera per arm. I",
+   "text": "Decided: one camera per arm. I would rather pay for a second sensor than debug a shared one.",
+   "summary": "",
+   "mood": {
+    "ai": 2,
+    "user": null,
+    "evidence": "Decided: one camera per arm. I"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "camera choice",
+    "second arm plan"
+   ],
+   "themeEvidence": {
+    "camera choice": "Decided: one camera per arm. I"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [
+    "Tom"
+   ],
+   "projects": [
+    "Second arm plan"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [
+    {
+     "to": "e_1a22e668380",
+     "reason": "answers the question parked before the demo",
+     "status": "accepted"
+    }
+   ],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a293373ac0",
+   "createdAt": "2026-12-20T12:30:00.000Z",
+   "updatedAt": "2026-12-20T12:30:00.000Z",
+   "ts": 1797766200000,
+   "date": "2026-12-20",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Slow Sunday: read in bed, laundry",
+   "text": "Slow Sunday: read in bed, laundry, fifteen minutes of Italian. Nothing planned tonight.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Slow Sunday: read in bed, laundry"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "rest",
+    "italian"
+   ],
+   "themeEvidence": {
+    "rest": "Slow Sunday: read in bed, laundry"
+   },
+   "domains": [
+    "leisure",
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a297541600",
+   "createdAt": "2026-12-21T07:40:00.000Z",
+   "updatedAt": "2026-12-21T07:40:00.000Z",
+   "ts": 1797835200000,
+   "date": "2026-12-21",
+   "time": "07:40",
+   "type": "journal",
+   "title": "Interviewed two candidates for the second-arm",
+   "text": "Interviewed two candidates for the second-arm team; one asked better questions than I would have.",
+   "summary": "",
+   "mood": {
+    "ai": 1,
+    "user": null,
+    "evidence": "Interviewed two candidates for the second-arm"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "hiring",
+    "second arm plan"
+   ],
+   "themeEvidence": {
+    "hiring": "Interviewed two candidates for the second-arm"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [],
+   "projects": [
+    "Second arm plan"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a29a99cb20",
+   "createdAt": "2026-12-21T22:55:00.000Z",
+   "updatedAt": "2026-12-21T22:55:00.000Z",
+   "ts": 1797890100000,
+   "date": "2026-12-21",
+   "time": "22:55",
+   "type": "journal",
+   "title": "Italian class: understood a whole joke",
+   "text": "Italian class: understood a whole joke about late trains and laughed at the right moment.",
+   "summary": "",
+   "mood": {
+    "ai": 2,
+    "user": null,
+    "evidence": "Italian class: understood a whole joke"
+   },
+   "energy": {
+    "ai": 2,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "italian",
+    "small wins"
+   ],
+   "themeEvidence": {
+    "italian": "Italian class: understood a whole joke"
+   },
+   "domains": [
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a29fb26b80",
+   "createdAt": "2026-12-22T22:40:00.000Z",
+   "updatedAt": "2026-12-22T22:40:00.000Z",
+   "ts": 1797975600000,
+   "date": "2026-12-22",
+   "time": "22:40",
+   "type": "journal",
+   "title": "Did the Italian homework on the",
+   "text": "Did the Italian homework on the tram again. Same pattern as the knee exercises.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Did the Italian homework on the"
+   },
+   "energy": {
+    "ai": 1,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "italian",
+    "homework"
+   ],
+   "themeEvidence": {
+    "italian": "Did the Italian homework on the"
+   },
+   "domains": [
+    "learning & projects"
+   ],
+   "people": [],
+   "projects": [
+    "Italian A2"
+   ],
+   "goals": [
+    "g_italian"
+   ],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a2a9acbdc0",
+   "createdAt": "2026-12-24T21:10:00.000Z",
+   "updatedAt": "2026-12-24T21:10:00.000Z",
+   "ts": 1798143000000,
+   "date": "2026-12-24",
+   "time": "21:10",
+   "type": "journal",
+   "title": "Proper eggs, proper coffee, newspaper. Slow",
+   "text": "Proper eggs, proper coffee, newspaper. Slow start.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Proper eggs, proper coffee, newspaper. Slow"
+   },
+   "energy": {
+    "ai": 4,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "rest",
+    "cooking"
+   ],
+   "themeEvidence": {
+    "rest": "Proper eggs, proper coffee, newspaper. Slow"
+   },
+   "domains": [
+    "leisure"
+   ],
+   "people": [],
+   "projects": [],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  },
+  {
+   "id": "e_1a2acf706c0",
+   "createdAt": "2026-12-25T12:30:00.000Z",
+   "updatedAt": "2026-12-25T12:30:00.000Z",
+   "ts": 1798198200000,
+   "date": "2026-12-25",
+   "time": "12:30",
+   "type": "journal",
+   "title": "Planning meeting for the demo ran",
+   "text": "Planning meeting for the demo ran long; we cut the gripper showcase and kept the pick-and-place.",
+   "summary": "",
+   "mood": {
+    "ai": 0,
+    "user": null,
+    "evidence": "Planning meeting for the demo ran"
+   },
+   "energy": {
+    "ai": 3,
+    "user": null,
+    "evidence": ""
+   },
+   "themes": [
+    "q4 demo",
+    "meetings"
+   ],
+   "themeEvidence": {
+    "q4 demo": "Planning meeting for the demo ran"
+   },
+   "domains": [
+    "work & career"
+   ],
+   "people": [
+    "Tom"
+   ],
+   "projects": [
+    "Q4 demo"
+   ],
+   "goals": [],
+   "tasks": [],
+   "questions": [],
+   "links": [
+    {
+     "to": "e_1a29fb26b80",
+     "reason": "same theme two days apart",
+     "status": "proposed"
+    }
+   ],
+   "followup": null,
+   "attachments": [],
+   "filing": "done",
+   "edited": false,
+   "example": true
+  }
+ ],
+ "trash": [],
+ "goals": [
+  {
+   "id": "g_half",
+   "label": "Run the April half marathon",
+   "why": "A long goal that makes the short runs mean something.",
+   "status": "active",
+   "createdAt": "2026-11-02T08:00:00.000Z",
+   "checkins": [
+    {
+     "at": "2026-11-22T20:00:00.000Z",
+     "note": "14 km done; knee needs care.",
+     "progress": 30
+    },
+    {
+     "at": "2026-12-20T20:00:00.000Z",
+     "note": "12 km pain-free after the physio weeks.",
+     "progress": 45
+    }
+   ],
+   "lastTouched": "2026-12-24T20:00:00.000Z",
+   "example": true
+  },
+  {
+   "id": "g_bird",
+   "label": "Ship the birdsong classifier write-up",
+   "why": "Finish one side project properly.",
+   "status": "active",
+   "createdAt": "2026-11-02T08:00:00.000Z",
+   "checkins": [
+    {
+     "at": "2026-12-02T20:00:00.000Z",
+     "note": "First model trained on own recordings.",
+     "progress": 40
+    }
+   ],
+   "lastTouched": "2026-12-24T20:00:00.000Z",
+   "example": true
+  },
+  {
+   "id": "g_italian",
+   "label": "Italian A2 course by spring",
+   "why": "Order dinner on the summer trip without switching to English.",
+   "status": "active",
+   "createdAt": "2026-12-05T08:00:00.000Z",
+   "checkins": [],
+   "lastTouched": "2026-12-24T20:00:00.000Z",
+   "example": true
+  }
+ ],
+ "threads": [
+  {
+   "id": "th_demo_1",
+   "title": "One shared camera or one per arm?",
+   "problem": "The second arm needs vision. One shared camera is cheaper; one per arm is easier to debug.",
+   "createdAt": "2026-11-30T21:00:00.000Z",
+   "updatedAt": "2026-12-08T21:30:00.000Z",
+   "status": "decided",
+   "stage": 5,
+   "example": true,
+   "steps": [
+    {
+     "role": "me",
+     "stage": 0,
+     "text": "The second arm needs vision. One shared camera is cheaper; one per arm is easier to debug.",
+     "at": ""
+    },
+    {
+     "role": "claude",
+     "stage": 1,
+     "text": "What do you know for certain about the cost of each layout, as opposed to what you estimate?",
+     "at": ""
+    },
+    {
+     "role": "me",
+     "stage": 1,
+     "text": "Shared: one sensor, one calibration, and both arms wait for the same frames. Separate: twice the hardware, but each arm can be tested alone.",
+     "at": ""
+    },
+    {
+     "role": "claude",
+     "stage": 2,
+     "text": "If the price were equal, which layout could the team debug faster?",
+     "at": ""
+    },
+    {
+     "role": "me",
+     "stage": 2,
+     "text": "Separate cameras, without hesitation. The cup problem came from camera latency.",
+     "at": ""
+    },
+    {
+     "role": "claude",
+     "stage": 4,
+     "text": "What will you decide, and what is the one sentence you would give the team?",
+     "at": ""
+    },
+    {
+     "role": "me",
+     "stage": 4,
+     "text": "One camera per arm. I would rather pay for a second sensor than debug a shared one.",
+     "at": ""
+    }
+   ],
+   "outcome": {
+    "title": "One camera per arm",
+    "decision": "Give each arm its own camera.",
+    "nextStep": "Order the second camera on Monday.",
+    "summary": "The extra sensor costs less than another latency hunt. Revisit if the budget is cut.",
+    "facts": [
+     "The shared layout is cheaper",
+     "The cup problem came from camera latency"
+    ],
+    "options": [
+     "Shared camera",
+     "One per arm",
+     "Decide after the demo"
+    ]
+   }
+  },
+  {
+   "id": "th_demo_2",
+   "title": "Keep the early recordings or protect sleep?",
+   "problem": "Dawn recordings for the side project cost an hour of sleep three mornings a week.",
+   "createdAt": "2026-12-20T22:00:00.000Z",
+   "updatedAt": "2026-12-20T22:10:00.000Z",
+   "status": "open",
+   "stage": 1,
+   "example": true,
+   "steps": [
+    {
+     "role": "me",
+     "stage": 0,
+     "text": "Dawn recordings for the side project cost an hour of sleep three mornings a week.",
+     "at": ""
+    },
+    {
+     "role": "claude",
+     "stage": 1,
+     "text": "How many clips do you actually still need, and how many mornings would that take?",
+     "at": ""
+    }
+   ],
+   "outcome": null
+  }
+ ],
+ "digests": [
+  {
+   "key": "w-2026-W51",
+   "id": "w-2026-W51",
+   "kind": "week",
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "entryIds": [
+    "e_1a2762d25c0",
+    "e_1a2768d4720",
+    "e_1a27864c640",
+    "e_1a283c426c0",
+    "e_1a288ea82c0",
+    "e_1a28d075e00",
+    "e_1a293373ac0"
+   ],
+   "data": {
+    "headline": "Italian week",
+    "narrative": "7 entries, mean mood +0.4. Most of the writing was about italian, second arm plan, planning. The good days came from running and the side project; the harder ones from sleep and the demo deadline.",
+    "mood_summary": "mean mood +0.4 over 7 rated entries",
+    "themes": [
+     {
+      "label": "italian",
+      "note": "3 entries"
+     },
+     {
+      "label": "second arm plan",
+      "note": "2 entries"
+     },
+     {
+      "label": "planning",
+      "note": "1 entries"
+     },
+     {
+      "label": "habits",
+      "note": "1 entries"
+     }
+    ],
+    "wins": [
+     "Decided: one camera per arm. I"
+    ],
+    "struggles": [
+     "Italian practice, 15 minutes on the"
+    ],
+    "open_loops": [],
+    "goals": [
+     {
+      "id": "g_half",
+      "note": "Distance up, knee managed with the physio routine."
+     }
+    ],
+    "patterns": [
+     "Sunday entries average lower than the rest of the week (1 of them)."
+    ],
+    "question": "Which of this week's good days could you schedule on purpose next week?",
+    "shifts": [],
+    "advice": "Protect the sleep the early recordings are eating."
+   },
+   "generatedAt": "2026-12-21T08:00:00.000Z",
+   "example": true
+  },
+  {
+   "key": "w-2026-W50",
+   "id": "w-2026-W50",
+   "kind": "week",
+   "from": "2026-12-07",
+   "to": "2026-12-13",
+   "entryIds": [
+    "e_1a252730780",
+    "e_1a254616a00",
+    "e_1a25c6d59c0",
+    "e_1a260f81200",
+    "e_1a264ddfec0",
+    "e_1a26a045ac0",
+    "e_1a26e213600"
+   ],
+   "data": {
+    "headline": "Camera choice week",
+    "narrative": "7 entries, mean mood -0.4. Most of the writing was about camera choice, second arm plan, knee. The good days came from running and the side project; the harder ones from sleep and the demo deadline.",
+    "mood_summary": "mean mood -0.4 over 7 rated entries",
+    "themes": [
+     {
+      "label": "camera choice",
+      "note": "1 entries"
+     },
+     {
+      "label": "second arm plan",
+      "note": "1 entries"
+     },
+     {
+      "label": "knee",
+      "note": "1 entries"
+     },
+     {
+      "label": "habits",
+      "note": "1 entries"
+     }
+    ],
+    "wins": [],
+    "struggles": [
+     "Compared the two camera layouts. Sharing",
+     "Knee exercises done, day 14 of",
+     "Did the Italian homework on the"
+    ],
+    "open_loops": [],
+    "goals": [
+     {
+      "id": "g_half",
+      "note": "Distance up, knee managed with the physio routine."
+     }
+    ],
+    "patterns": [
+     "Sunday entries average lower than the rest of the week (1 of them)."
+    ],
+    "question": "Which of this week's good days could you schedule on purpose next week?",
+    "shifts": [],
+    "advice": "Protect the sleep the early recordings are eating."
+   },
+   "generatedAt": "2026-12-14T08:00:00.000Z",
+   "example": true
+  },
+  {
+   "key": "m-2026-11",
+   "id": "m-2026-11",
+   "kind": "month",
+   "from": "2026-11-01",
+   "to": "2026-11-30",
+   "entryIds": [
+    "e_1a19e347380",
+    "e_1a1a12c56c0",
+    "e_1a1a82ec5c0",
+    "e_1a1b09f6ac0",
+    "e_1a1b7063600",
+    "e_1a1b9e2a200",
+    "e_1a1c4263240",
+    "e_1a1c955b600",
+    "e_1a1cf8592c0",
+    "e_1a1d8c8ca00",
+    "e_1a1def8a6c0",
+    "e_1a1e41f02c0",
+    "e_1a1f09a3380",
+    "e_1a1fcd54e00",
+    "e_1a20533a380",
+    "e_1a2082b86c0",
+    "e_1a20a67bb20",
+    "e_1a20c3f3a40",
+    "e_1a218df0a00",
+    "e_1a21cc4f6c0",
+    "e_1a22419cb80",
+    "e_1a228edc1c0",
+    "e_1a22e668380"
+   ],
+   "data": {
+    "headline": "Running week",
+    "narrative": "23 entries, mean mood +0.1. Most of the writing was about running, friendship, debugging. The good days came from running and the side project; the harder ones from sleep and the demo deadline.",
+    "mood_summary": "mean mood +0.1 over 22 rated entries",
+    "themes": [
+     {
+      "label": "running",
+      "note": "3 entries"
+     },
+     {
+      "label": "friendship",
+      "note": "3 entries"
+     },
+     {
+      "label": "debugging",
+      "note": "3 entries"
+     },
+     {
+      "label": "italian",
+      "note": "3 entries"
+     }
+    ],
+    "wins": [
+     "Ran 10 km along the lake",
+     "Climbing with Lena after work. Forearms"
+    ],
+    "struggles": [
+     "Italian practice, 25 minutes on the",
+     "Gripper controller rewritten; the cup still",
+     "Sunday evening and the fridge is"
+    ],
+    "open_loops": [
+     {
+      "text": "One shared camera, or one per arm?",
+      "since": "2026-11-30"
+     }
+    ],
+    "goals": [
+     {
+      "id": "g_half",
+      "note": "Distance up, knee managed with the physio routine."
+     }
+    ],
+    "patterns": [
+     "Sunday entries average lower than the rest of the week (4 of them)."
+    ],
+    "question": "Which of this week's good days could you schedule on purpose next week?",
+    "shifts": [],
+    "advice": "Protect the sleep the early recordings are eating."
+   },
+   "generatedAt": "2026-12-01T08:00:00.000Z",
+   "example": true
+  }
+ ],
+ "insights": [
+  {
+   "key": "w-2026-W52",
+   "id": "w-2026-W52",
+   "generatedAt": "2026-12-25T08:35:00.000Z",
+   "example": true,
+   "items": [
+    {
+     "text": "Entries that mention sleep average a full point below the rest; the earplugs week is the exception.",
+     "evidence": "themeMood: sleep",
+     "confidence": "moderate"
+    },
+    {
+     "text": "Running days are the best-rated days, but they are also the days with the most other activity, so the direction of cause is open.",
+     "evidence": "themeMood: running",
+     "confidence": "suggestive"
+    },
+    {
+     "text": "The Sunday dip is consistent across six Sundays; it is a weekly rhythm, not an event.",
+     "evidence": "weekday profile",
+     "confidence": "moderate"
+    }
+   ]
+  }
+ ],
+ "headsup": [
+  {
+   "key": "2026-12-25",
+   "id": "2026-12-25",
+   "generatedAt": "2026-12-25T08:30:00.000Z",
+   "example": true,
+   "data": {
+    "state": "Eight weeks in, the journal shows a demo crunch in the middle, a recovery driven by running and the side project, and a sleep debt that keeps coming back through the neighbours and the early recordings. The camera question is settled; the sleep question is not.",
+    "in_play": [
+     {
+      "theme": "running",
+      "reading": "Distance up and knee quiet since the physio routine.",
+      "trend": "rising"
+     },
+     {
+      "theme": "sleep",
+      "reading": "Better after the earplugs, undercut by the dawn recordings.",
+      "trend": "steady"
+     },
+     {
+      "theme": "italian",
+      "reading": "Daily practice is real now that the course has an end date.",
+      "trend": "rising"
+     }
+    ],
+    "heads_up": [
+     {
+      "text": "Three of the last seven entries were written after 22:30 with energy at 2 or below.",
+      "level": "watch",
+      "evidence": "entries by time and energy",
+      "confidence": "suggestive"
+     },
+     {
+      "text": "Sunday entries average −0.7 against +0.6 for the rest of the week.",
+      "level": "watch",
+      "evidence": "weekday profile",
+      "confidence": "moderate"
+     },
+     {
+      "text": "Eleven consecutive days with an entry.",
+      "level": "good",
+      "evidence": "writing streak",
+      "confidence": "strong"
+     }
+    ],
+    "forecast": [
+     {
+      "text": "If the dawn recordings continue three mornings a week, expect another low-energy stretch within a fortnight.",
+      "horizon": "next week",
+      "basis": "energy after early starts",
+      "confidence": "low"
+     }
+    ],
+    "suggestions": [
+     "Decide how many clips the classifier still needs and stop recording when you have them.",
+     "Move the laundry to Saturday every week, since the one experiment coincided with a lighter Sunday."
+    ],
+    "blind_spots": [
+     "The Italian goal has no check-in yet.",
+     "The second arm has a kickoff and a camera decision, but no written milestones yet."
+    ],
+    "question": "What would a Sunday look like if you designed it instead of letting it happen?"
+   }
+  }
+ ],
+ "settings": {
+  "id": "main",
+  "instructions": "Call the robotics work “the demo” or “the second arm”. Be direct in reviews.",
+  "filingTier": "default",
+  "weekStart": 1,
+  "headsupAuto": false
+ }
+}
